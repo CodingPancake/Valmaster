@@ -30,3 +30,12 @@ async function updateStatus() {
 // run immediately and update every 5 seconds
 updateStatus();
 setInterval(updateStatus, 5000);
+
+const video = document.getElementById("bg-video");
+const btn = document.getElementById("sound-btn");
+
+btn.addEventListener("click", () => {
+  video.muted = false;
+  video.volume = 0.5;
+  btn.style.display = "none";
+});
